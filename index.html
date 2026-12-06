@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockchain Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Blockchain Platform</h1>
+        <nav>
+            <ul>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#connect">Connect Wallet</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="features">
+        <h2>Features</h2>
+        <ul>
+            <li>Decentralized Transactions</li>
+            <li>Smart Contracts</li>
+            <li>Secure and Transparent</li>
+            <li>User-Friendly Interface</li>
+        </ul>
+    </section>
+
+    <section id="connect">
+        <h2>Connect Your Wallet</h2>
+        <button id="connectButton">Connect Wallet</button>
+        <div id="walletAddress"></div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are dedicated to providing a robust and secure blockchain platform for all your needs.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Blockchain Platform. All rights reserved.</p>
+    </footer>
+
+    <script>
+        $(document).ready(function() {
+            $('#connectButton').click(function() {
+                // Placeholder for wallet connection logic
+                $('#walletAddress').text('Wallet connected: 0x1234567890abcdef...');
+            });
+        });
+    </script>
+</body>
+</html>
