@@ -6,6 +6,7 @@
     <title>Blockchain Platform</title>
     <link rel="stylesheet" href="styles.css">
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/web3/1.5.0/web3.min.js"></script>
 </head>
 <body>
     <header>
@@ -33,6 +34,7 @@
         <h2>Connect Your Wallet</h2>
         <button id="connectButton">Connect Wallet</button>
         <div id="walletAddress"></div>
+        <div id="accountBalance"></div>
     </section>
 
     <section id="about">
@@ -45,12 +47,10 @@
     </footer>
 
     <script>
+        let web3;
+        let account;
+
         $(document).ready(function() {
-            $('#connectButton').click(function() {
-                // Placeholder for wallet connection logic
-                $('#walletAddress').text('Wallet connected: 0x1234567890abcdef...');
-            });
-        });
-    </script>
-</body>
-</html>
+            $('#connectButton').click(async function() {
+                if (window.ethereum) {
+                    web3 = new Web3(window.ethereum);
